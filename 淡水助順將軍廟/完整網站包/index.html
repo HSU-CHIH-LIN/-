@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<!-- ==================== HEAD：不顯示在畫面上，給瀏覽器讀的設定 ==================== -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>淡水助順將軍廟｜神明故事・心理測驗・周邊探索</title>
+  <meta name="description" content="探索淡水助順將軍廟的神明故事、互動心理測驗，以及淡水老街、紅毛城等周邊景點。">
+
+  <!-- 字型（放在 head 裡載入） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- CSS 樣式表（全部在 head 用 link 引入） -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+
+<!-- ==================== BODY：使用者看得見的網頁內容 ==================== -->
+<body>
+
+  <!-- 頁首導覽 -->
+  <header>
+    <div class="nav-inner">
+      <a href="#home" class="logo">淡水助順將軍廟</a>
+      <nav>
+        <ul>
+          <li><a href="#stories">神明故事</a></li>
+          <li><a href="#quiz">心理測驗</a></li>
+          <li><a href="#surroundings">周邊展示</a></li>
+          <li><a href="#visit">參訪資訊</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 主要內容 -->
+  <main>
+
+    <section class="hero" id="home">
+      <div>
+        <p class="hero-badge">新北市淡水區 · 信仰與文化</p>
+        <h1>淡水助順將軍廟</h1>
+        <p>座落淡水河畔的信仰據點，供奉助順將軍（池府千歲），護佑地方安寧、驅邪祈福。邀您認識神明故事、測測今日運勢，並探索淡水周邊風景。</p>
+        <div class="hero-cta">
+          <a href="#stories" class="btn btn-primary">認識神明</a>
+          <a href="#quiz" class="btn btn-outline">開始測驗</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="stories">
+      <div class="inner">
+        <div class="section-title">
+          <h2>神明故事</h2>
+          <div class="divider"></div>
+          <p>助順將軍的由來與廟宇信仰脈絡</p>
+        </div>
+
+        <div class="story-grid">
+          <article class="story-card">
+            <div class="icon">⚓</div>
+            <h3>池府千歲・助順將軍</h3>
+            <p>助順將軍為民間信仰中的「王爺」之一，俗稱池府千歲。相傳原為唐代進士池夢彪，因義行感天，被奉為護國佑民之神，能消災解厄、指引迷途，在台灣沿海與河港聚落廣受崇敬。</p>
+          </article>
+          <article class="story-card">
+            <div class="icon">🌊</div>
+            <h3>淡水河畔的守護</h3>
+            <p>淡水自古為貿易港埠，舟楫往來、疫病與風浪常為百姓所憂。助順將軍廟坐鎮河岸，象徵對水患、瘟疫的庇佑，亦承載移民社會對「平安到家」的深切期盼，與媽祖、清水祖師等信仰並存共榮。</p>
+          </article>
+          <article class="story-card">
+            <div class="icon">🙏</div>
+            <h3>信仰與民俗</h3>
+            <p>信眾常於廟中祈求身體康泰、事業順遂、出行平安。廟方亦於王爺誕辰、遶境等節慶舉辦祭典，鑼鼓、神轎、陣頭展現淡水在地宗教文化，是認識北台灣民俗的絕佳窗口。</p>
+          </article>
+        </div>
+
+        <div class="timeline">
+          <h3>信仰簡史</h3>
+          <ul>
+            <li><strong>清代以降</strong> — 淡水開港後人口聚集，民間王爺信仰隨閩南移民傳入，助順將軍廟成為地方重要公廟之一。</li>
+            <li><strong>日治時期</strong> — 廟宇歷經整建與保存，見證淡水從港埠到觀光城鎮的轉變。</li>
+            <li><strong>當代</strong> — 廟宇持續辦理祈福法會、公益活動，連結老街文化、宗教觀光，讓傳統信仰走入現代生活。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <div class="inner">
+        <div class="section-title">
+          <h2>心理測驗</h2>
+          <div class="divider"></div>
+          <p>「今日神明想對你說」— 五題測出你的守護指引</p>
+        </div>
+
+        <div class="quiz-box">
+          <div class="quiz-start" id="quizStart">
+            <p class="quiz-intro">靜心一想，憑直覺選出最貼近你此刻心境的選項。測驗約需兩分鐘，結果僅供娛樂與自我反思，並非占卜定論。</p>
+            <button type="button" class="btn btn-primary btn-block" id="btnStartQuiz">開始測驗</button>
+          </div>
+
+          <div class="quiz-active hidden" id="quizActive">
+            <div class="quiz-progress"><div class="quiz-progress-bar" id="progressBar"></div></div>
+            <p class="quiz-question" id="questionText"></p>
+            <div class="quiz-options" id="optionsContainer"></div>
+          </div>
+
+          <div class="quiz-result" id="quizResult">
+            <div class="result-icon" id="resultIcon"></div>
+            <h3 id="resultTitle"></h3>
+            <p id="resultDesc"></p>
+            <button type="button" class="btn btn-primary btn-block" id="btnRetry">再測一次</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="surroundings">
+      <div class="section-title">
+        <h2>周邊展示</h2>
+        <div class="divider"></div>
+        <p>從助順將軍廟出發，漫步淡水河畔文化</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="place-card">
+          <div class="place-img a">🏮</div>
+          <div class="place-body">
+            <h3>淡水老街</h3>
+            <p class="place-meta">步行約 10 分鐘</p>
+            <p>沿坡道而上，阿給、魚酥、鐵蛋等在地小吃林立，古意招牌與河岸風光交織，是體驗淡水味的必訪路線。</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="place-img b">🏰</div>
+          <div class="place-body">
+            <h3>紅毛城</h3>
+            <p class="place-meta">步行約 15 分鐘</p>
+            <p>國定古蹟，見證西班牙、荷蘭、清治等歷史層疊。高點可俯瞰淡水河出海口，夕陽時分尤為迷人。</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="place-img c">⛪</div>
+          <div class="place-body">
+            <h3>淡水禮拜堂</h3>
+            <p class="place-meta">步行約 12 分鐘</p>
+            <p>哥特式建築與馬賽克彩窗，見證淡水基督教與多元宗教並存的歷史風貌，適合建築與攝影愛好者。</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="place-img d">🌅</div>
+          <div class="place-body">
+            <h3>淡水漁人碼頭</h3>
+            <p class="place-meta">搭公車約 20 分鐘</p>
+            <p>情人橋、木棧道與河海夕照，晚餐與夜景熱點；可搭渡輪往返八里，感受大台北難得的水岸浪漫。</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="place-img e">🎨</div>
+          <div class="place-body">
+            <h3>滬尾藝術坊</h3>
+            <p class="place-meta">步行約 8 分鐘</p>
+            <p>由古蹟改建，展示在地藝文與工藝，常有展覽與市集，適合拜廟後順道感受文創與歷史空間。</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <div class="place-img f">🚶</div>
+          <div class="place-body">
+            <h3>金色水岸步道</h3>
+            <p class="place-meta">步行約 5 分鐘</p>
+            <p>沿淡水河濱散步或騎單車，遠眺關渡平原與觀音山，河風徐徐，是祈福後靜心沉澱的絕佳路線。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="section-title">
+        <h2>參訪資訊</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="visit-info">
+        <p><strong>地址</strong>：新北市淡水區（請依廟方公告為準）</p>
+        <p><strong>開放</strong>：一般每日上午至傍晚（節慶期間可能有調整）</p>
+        <p><strong>建議</strong>：進廟請著裝整齊、輕聲慢步；攝影前可先禮貌詢問廟方</p>
+        <p><strong>交通</strong>：捷運淡水站步行或轉乘公車；假日停車位有限，建議大眾運輸</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 頁尾 -->
+  <footer>
+    <p><span>淡水助順將軍廟</span> · 傳承信仰 · 連結文化 · 歡迎參訪</p>
+    <p class="footer-note">本網頁為文化推廣示範頁，實際地址與活動請以廟方公布為準</p>
+  </footer>
+
+  <!-- JavaScript 放在 body 最後（測驗互動） -->
+  <script src="js/quiz.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+淡水助順將軍廟 — 多頁式網站
+================================
+
+【如何開啟】
+  雙擊 index.html 進入首頁，再點上方選單開啟各專頁。
+
+【網頁檔案】
+
+  index.html          首頁
+  stories.html        神明故事
+  temple.html         廟宇與神明風範（獨立頁）
+  quiz.html           心理測驗
+  surroundings.html   周邊展示（結緣商品、籤詩、點燈、景點）
+  visit.html          參訪資訊
+
+【共用資源】
+
+  css/style.css
+  js/quiz.js          （心理測驗頁）
+  js/lightbox.js      （神明風範頁點圖放大）
+  images/             （圖片資料夾）

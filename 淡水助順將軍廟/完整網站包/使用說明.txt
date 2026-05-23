@@ -1,0 +1,43 @@
+淡水助順將軍廟 — 網站檔案說明
+================================
+
+【如何開啟網站】
+  雙擊 index.html，或用瀏覽器（Chrome、Safari）開啟即可。
+
+【必備檔案一覽】共 6 個
+
+  index.html          → 網頁主檔（含 head 與 body）
+  css/base.css        → 基礎樣式（顏色變數、字型）
+  css/layout.css      → 版面（頁首、主視覺、區塊、頁尾）
+  css/components.css  → 元件（按鈕、卡片、心理測驗）
+  css/style.css       → 可選：一次引入上面三個 CSS
+  js/quiz.js          → 心理測驗互動程式
+
+【資料夾結構】
+
+  淡水助順將軍廟/
+  ├── index.html
+  ├── 使用說明.txt
+  ├── 完整網站包/        ← 與上面相同，可整包複製繳交
+  │   ├── index.html
+  │   ├── css/
+  │   │   ├── base.css
+  │   │   ├── layout.css
+  │   │   ├── components.css
+  │   │   └── style.css
+  │   └── js/
+  │       └── quiz.js
+  ├── css/
+  │   ├── base.css
+  │   ├── layout.css
+  │   ├── components.css
+  │   └── style.css
+  └── js/
+      └── quiz.js
+
+【head 與 body 分工】
+  head：標題、meta、在 <link> 引入 css
+  body：header、main 內容、footer、最後 <script> 引入 js
+
+【網站區塊】
+  神明故事、心理測驗、周邊展示、參訪資訊
